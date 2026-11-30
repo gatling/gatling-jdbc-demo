@@ -12,6 +12,6 @@ lazy val gatlingSbtPluginDemo = rootProject
     libraryDependencies ++= Seq(
       "io.gatling.highcharts" % "gatling-charts-highcharts" % gatlingVersion % "test",
       "io.gatling"            % "gatling-jdbc"            % gatlingJdbcVersion % "test",
-      "org.postgresql"        % "postgresql"              % "42.7.14" % "test",
+      "org.postgresql"        % "postgresql"              % "42.7.15" % "test",
       "io.gatling"            % "gatling-test-framework"  % gatlingVersion % "test")
   )
