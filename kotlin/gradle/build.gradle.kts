@@ -23,7 +23,7 @@ repositories {
 
 dependencies {
   gatlingImplementation("io.gatling:gatling-jdbc-java:3.16.1.1")
-  gatlingImplementation("org.postgresql:postgresql:42.7.14")
+  gatlingImplementation("org.postgresql:postgresql:42.7.15")
 }
 
 gatling {
