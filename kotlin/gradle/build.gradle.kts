@@ -27,7 +27,7 @@ dependencies {
 }
 
 gatling {
-  // Enterprise Cloud (https://cloud.gatling.io/) configuration reference: https://docs.gatling.io/reference/integrations/build-tools/gradle-plugin/#running-your-simulations-on-gatling-enterprise-cloud
+  // Enterprise Cloud (https://cloud.gatling.io/) configuration reference: https://docs.gatling.io/integrations/build-tools/gradle-plugin/#running-your-simulations-on-gatling-enterprise
 }
 
 spotless {
